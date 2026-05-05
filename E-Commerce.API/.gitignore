@@ -1,0 +1,23 @@
+﻿# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output — never push these
+**/bin/
+**/obj/
+
+# Secrets — CRITICAL, never push
+**/appsettings.Development.json
+**/appsettings.Production.json
+**/appsettings.Local.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+**/packages/
